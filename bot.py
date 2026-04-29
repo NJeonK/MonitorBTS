@@ -12,7 +12,7 @@ def enviar_telegram(mensaje):
 
 def revisar_ticketmaster():
     # URL de la fecha específica (Cámbiala por la real)
-    url_evento = "URL_DE_TICKETMASTER_AQUI" 
+    url_evento = "https://www.ticketmaster.com.mx/bts-world-tour-arirang-in-mexico-ciudad-de-mexico-07-05-2026/event/1400642AA1B78268"
     
     options = Options()
     options.add_argument("--headless") # Obligatorio en la nube
